@@ -1,4 +1,4 @@
-# Welcome to the UFS fork for ccpp-physics wiki!
+# Welcome to the UFS ccpp-physics fork wiki!
 
 The UFS ccpp-physics fork was created to better serve the UFS community. This fork is co-managed by NWS/NCEP/EMC and DTC, and managed following the [management guideline](https://docs.google.com/document/d/1DgDrzyVfkC9sM5gM57vlI9KG133broIYQr8RkcDma3k/edit#heading=h.bsfn4r8tpzlq). 
 ############################################################################
