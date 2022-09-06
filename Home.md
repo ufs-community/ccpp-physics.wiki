@@ -1,5 +1,5 @@
 # Welcome to the UFS fork for ccpp-physics wiki!
-######################################################################################################################
+############################################################################
 
 ######################################################################################################################
 * This fork is created from the authoritative ccpp-physics repo https://github.com/NCAR/ccpp-physics and aimed to serve the UFS modeling community;
