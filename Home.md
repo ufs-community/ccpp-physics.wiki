@@ -1,4 +1,4 @@
-# Welcome to the ccpp-physics wiki!
+# Welcome to the ufs-community/ccpp-physics wiki!
 * This fork is created from the authoritative ccpp-physics repo https://github.com/NCAR/ccpp-physics and aimed to serve the UFS modeling community;
 * This fork is co-managed by NWS/NCEP/EMC and DTC;
 * This fork syncs with the authoritative repo bi-weekly;
