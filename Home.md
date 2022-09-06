@@ -1,6 +1,6 @@
-# Welcome to the UFS ccpp-physics fork wiki!
+# Welcome to the ccpp-physics UFS fork wiki!
 
-The UFS ccpp-physics fork was created from the authoritative ccpp-physics repo https://github.com/NCAR/ccpp-physics and aimed to serve the UFS modeling community. This fork is co-managed by NWS/NCEP/EMC and DTC, and managed following the [management guidance](https://github.com/ufs-community/ccpp-physics/wiki/Guidance-for-Managing-CCPP-Physics-UFS-Application-Fork). 
+The ccpp-physics UFS fork was created from the authoritative ccpp-physics repo https://github.com/NCAR/ccpp-physics and aimed to serve the UFS modeling community. This fork is co-managed by NWS/NCEP/EMC and DTC, and managed following the [management guidance](https://github.com/ufs-community/ccpp-physics/wiki/Guidance-for-Managing-CCPP-Physics-UFS-Application-Fork). 
 ############################################################################
 * This fork syncs with the authoritative repo bi-weekly;
 * This fork is used as the official physics code repository for all UFS applications, including MRW, SRW, S2S, HAFS, AQM and other emerging UFS applications. All UFS applications point to the **ufs/dev** branch or have a tag in the UFS fork; 
