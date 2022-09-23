@@ -11,6 +11,6 @@ The ccpp-physics UFS fork was created from the authoritative ccpp-physics repo h
 * Authors of updates and new physics parameterizations committed to this Fork shall work with DTC CCPP team to either update existing documentation or provide new content to the CCPP Technical Documentation (https://ccpp-techdoc.readthedocs.io/) and Scientific Documentation (https://dtcenter.ucar.edu/GMTB/v6.0.0/sci_doc/).
 
 # Instructions
-  Please create an [issue](https://github.com/ufs-community/ccpp-physics/issues) before create a PR;
-  Anyone who created a PR to this Fork also needs to create two corresponding PRs to fv3atm and ufs-weather-model, respectively;
-  The PR will be added into the ufs-weather-model [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue)  
+  * Please create an [issue](https://github.com/ufs-community/ccpp-physics/issues) before create a PR;
+*   Anyone who created a PR to this Fork also needs to create two corresponding PRs to fv3atm and ufs-weather-model, respectively;
+*   The ufs-weather-model PR will be added into the ufs-weather-model [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue)  
