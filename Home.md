@@ -18,9 +18,9 @@ The ccpp-physics UFS fork was created from the authoritative ccpp-physics repo h
 1.  The ufs-weather-model PR will be added into the ufs-weather-model [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue)
 1.  _If the code developers feel the commit process is too stressful, please deliver the code owners their ccpp-physics code or provide their branch. The code owners will take care of the rest work._  
 
-# Instructions for ccpp-physics code owners
+# The procedures for ccpp-physics code managers
 * The commit process for any PR in this fork will follow the standard procedure by ufs-weather-model;
 * Those ccpp-physics PRs that go to NCAR/ccpp-physics main branch (hereafter, NCAR/main) will be tested for all host models and merged by the code owners of NCAR/main;
-* The code owners of this fork will send a PR to NCAR/main biweekly to merge the PRs in this fork into NCAR/main. The tests for all host models will be conducted by the code owners of NCAR/main and this fork;
+* ufs/dev => NCAR/main: The code managers of this fork will send a PR to NCAR/main to merge the PRs in this fork into NCAR/main. The tests for all host models will be conducted by the code owners of NCAR/main and this fork;
 * After the merge, the code owners of this fork will create a PR to fv3atm to update the hash. 
 
