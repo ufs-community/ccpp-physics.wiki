@@ -15,9 +15,9 @@ The ccpp-physics UFS fork was created from the authoritative ccpp-physics repo h
 1.  Before creating a PR to the ufs/dev branch, the developers need to conduct [a full regression test (RT)](https://github.com/ufs-community/ufs-weather-model/wiki/Running-regression-test-using-rt.sh) on any major platform (e.g., Hera, Jet, Orion, WCOSS2 and Cheyenne); If a new case of RT is added, this RT needs to pass the full [ORT test](https://github.com/ufs-community/ufs-weather-model/wiki/Running-unit-tests-using-utest).
 1.  Anyone who created a PR to the ufs/dev branch of this fork also needs to create two corresponding PRs to the develop branch of [https://github.com/NOAA-EMC/fv3atm](https://github.com/NOAA-EMC/fv3atm) and [https://github.com/ufs-community/ufs-weather-model](https://github.com/ufs-community/ufs-weather-model), respectively.
 1.  The ufs-weather-model PR will be added into the ufs-weather-model [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue).
-1.  _If the code developers feel the commit process is too stressful, please deliver the code owners their ccpp-physics code or provide their branch. The code owners will take care of the rest work._  
+1.  _If the code developers feel the commit process is too stressful, please deliver the fork managers their ccpp-physics code or provide the Github link of their branch. The fork managers will take care of the rest work. The fork managers will require the code developers to review the PR._  
 
-# The procedures for ccpp-physics code managers
+# The procedures for the fork managers
 * The commit process for any PR in this fork will follow the standard procedure by ufs-weather-model;
 * Those ccpp-physics PRs that go to NCAR/ccpp-physics main branch (hereafter, NCAR/main) will be tested for all host models and merged by the code owners of NCAR/main;
 * ufs/dev => NCAR/main: The code managers of this fork will send a PR to NCAR/main to merge the PRs in this fork into NCAR/main. The tests for all host models will be conducted by the code owners of NCAR/main and this fork;
