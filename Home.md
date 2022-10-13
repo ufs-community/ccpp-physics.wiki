@@ -20,6 +20,6 @@ The ccpp-physics UFS fork was created from the authoritative ccpp-physics repo h
 # The protocols for the fork managers
 * For the PR into the ufs/dev branch of this fork (hereafter, UFS/dev), the commit process will follow the standard procedure by the ufs-weather-model.
 * For the PR into the NCAR/ccpp-physics main branch (hereafter, NCAR/main), it will be tested for all host models and merged by the code owners of NCAR/main.
-* **UFS/dev => NCAR/main**: The code managers of this fork will send a PR to NCAR/main to merge the PRs in this fork into NCAR/main. The tests for all host models will be conducted by the code managers of NCAR/main.
-* **NCAR/main => UFS/dev**: The code managers of NCAR/main will send a PR to UFS/dev. The testing process will follow the protocol of the ufs-weather-model. 
+* **UFS/dev => NCAR/main**: The code managers of this fork will send a PR to NCAR/main timely. The tests for all host models will be conducted by the code managers of NCAR/main.
+* **NCAR/main => UFS/dev**: The code managers of NCAR/main will send a PR to UFS/dev timely. The testing process will follow the protocol of the ufs-weather-model. 
 
